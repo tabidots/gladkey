@@ -1,0 +1,307 @@
+{
+  "id": "custom-f7e1a61b-e209-441d-95cd-fd758efc08f5",
+  "name": "Gladkey (Гладкий)",
+  "description": "Custom Russian layout - https://github.com/tabidots/gladkey",
+  "version": 1,
+  "keys": {
+    "Digit1": {
+      "default": {
+        "base": "1",
+        "shift": "!"
+      }
+    },
+    "Digit2": {
+      "default": {
+        "base": "2",
+        "shift": "@"
+      }
+    },
+    "Digit3": {
+      "default": {
+        "base": "3",
+        "shift": "№"
+      }
+    },
+    "Digit4": {
+      "default": {
+        "base": "4",
+        "shift": ";"
+      }
+    },
+    "Digit5": {
+      "default": {
+        "base": "5",
+        "shift": "%"
+      }
+    },
+    "Digit6": {
+      "default": {
+        "base": "6",
+        "shift": ":"
+      }
+    },
+    "Digit7": {
+      "default": {
+        "base": "7",
+        "shift": "*"
+      }
+    },
+    "Digit8": {
+      "default": {
+        "base": "8",
+        "shift": "₽"
+      }
+    },
+    "Digit9": {
+      "default": {
+        "base": "9",
+        "shift": "("
+      }
+    },
+    "Digit0": {
+      "default": {
+        "base": "0",
+        "shift": ")"
+      }
+    },
+    "KeyQ": {
+      "default": {
+        "base": "у",
+        "shift": "У"
+      }
+    },
+    "KeyW": {
+      "default": {
+        "base": "а",
+        "shift": "А"
+      }
+    },
+    "KeyE": {
+      "default": {
+        "base": "я",
+        "shift": "Я"
+      }
+    },
+    "KeyR": {
+      "default": {
+        "base": "ь",
+        "shift": "Ь",
+        "alt": "ъ",
+        "altShift": "Ъ"
+      }
+    },
+    "KeyT": {
+      "default": {
+        "base": "ж",
+        "shift": "Ж"
+      }
+    },
+    "KeyY": {
+      "default": {
+        "base": "щ",
+        "shift": "Щ"
+      }
+    },
+    "KeyU": {
+      "default": {
+        "base": ".",
+        "shift": "?",
+        "alt": "«",
+        "altShift": "»"
+      }
+    },
+    "KeyI": {
+      "default": {
+        "base": "д",
+        "shift": "Д"
+      }
+    },
+    "KeyO": {
+      "default": {
+        "base": "м",
+        "shift": "М"
+      }
+    },
+    "KeyP": {
+      "default": {
+        "base": "г",
+        "shift": "Г"
+      }
+    },
+    "BracketLeft": {
+      "default": {
+        "base": "х",
+        "shift": "Х"
+      }
+    },
+    "BracketRight": {
+      "default": {
+        "base": "ц",
+        "shift": "Ц"
+      }
+    },
+    "KeyA": {
+      "default": {
+        "base": "и",
+        "shift": "И"
+      }
+    },
+    "KeyS": {
+      "default": {
+        "base": "о",
+        "shift": "О"
+      }
+    },
+    "KeyD": {
+      "default": {
+        "base": "е",
+        "shift": "Е",
+        "alt": "ё",
+        "altShift": "Ё"
+      }
+    },
+    "KeyF": {
+      "default": {
+        "base": "с",
+        "shift": "С"
+      }
+    },
+    "KeyG": {
+      "default": {
+        "base": "з",
+        "shift": "З"
+      }
+    },
+    "KeyH": {
+      "default": {
+        "base": "л",
+        "shift": "Л"
+      }
+    },
+    "KeyJ": {
+      "default": {
+        "base": "н",
+        "shift": "Н"
+      }
+    },
+    "KeyK": {
+      "default": {
+        "base": "т",
+        "shift": "Т"
+      }
+    },
+    "KeyL": {
+      "default": {
+        "base": "к",
+        "shift": "К"
+      }
+    },
+    "Semicolon": {
+      "default": {
+        "base": "в",
+        "shift": "В"
+      }
+    },
+    "Quote": {
+      "default": {
+        "base": "б",
+        "shift": "Б",
+        "alt": "´"
+      }
+    },
+    "KeyZ": {
+      "default": {
+        "base": "ы",
+        "shift": "Ы"
+      }
+    },
+    "KeyX": {
+      "default": {
+        "base": "э",
+        "shift": "Э"
+      }
+    },
+    "KeyC": {
+      "default": {
+        "base": "ф",
+        "shift": "Ф"
+      }
+    },
+    "KeyV": {
+      "default": {
+        "base": "й",
+        "shift": "Й"
+      }
+    },
+    "KeyB": {
+      "default": {
+        "base": "ю",
+        "shift": "Ю"
+      }
+    },
+    "KeyN": {
+      "default": {
+        "base": ",",
+        "shift": "-",
+        "alt": "—"
+      }
+    },
+    "KeyM": {
+      "default": {
+        "base": "р",
+        "shift": "Р"
+      }
+    },
+    "Comma": {
+      "default": {
+        "base": "ш",
+        "shift": "Ш"
+      }
+    },
+    "Period": {
+      "default": {
+        "base": "ч",
+        "shift": "Ч"
+      }
+    },
+    "Slash": {
+      "default": {
+        "base": "п",
+        "shift": "П"
+      }
+    },
+    "Minus": {
+      "default": {
+        "base": "\"",
+        "shift": "_",
+        "alt": "'"
+      }
+    },
+    "Equal": {
+      "default": {
+        "base": "=",
+        "shift": "+"
+      }
+    },
+    "Backslash": {
+      "default": {
+        "base": "\\",
+        "shift": "|"
+      }
+    },
+    "IntlBackslash": {
+      "default": {}
+    },
+    "Backquote": {
+      "default": {
+        "base": "`",
+        "shift": "~"
+      }
+    },
+    "Space": {
+      "default": {
+        "base": " "
+      }
+    }
+  }
+}
