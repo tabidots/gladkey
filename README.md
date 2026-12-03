@@ -165,4 +165,4 @@ Pressing any other key after `щ` or `Щ` outputs the letter normally, followed 
 
 ## Platforms
 
-The setup above is macOS-specific (Karabiner-Elements, Ukelele, the Option layer). Equivalents for Linux (XKB) and Windows (e.g. MSKLC or AutoHotkey) would be welcome. Pull requests and issues are open.<img width="492" height="176" alt="gladkey-heat" src="https://github.com/user-attachments/assets/9d2b20f8-72d6-47f8-8834-e0088dc9fb3d" />
+The setup above is macOS-specific (Karabiner-Elements, Ukelele, the Option layer). Equivalents for Linux (XKB) and Windows (e.g. MSKLC or AutoHotkey) would be welcome. Pull requests and issues are open.
