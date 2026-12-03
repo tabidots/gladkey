@@ -37,6 +37,8 @@ Layouts not intended for standard row-staggered keyboards are excluded from this
 
 > [!NOTE]
 > Both Gladkey rows use the modified fingermap described under "Fingermap" below, so some alt fingering is baked in. Only the first row also applies the alt fingerings listed in "Alt fingerings" below. The stats for all layouts besides Gladkey reflect the standard fingermap (as published on AKL.gg).
+>
+> A further modification involves using the thumb on the `V` key (described below), but the stats above do not reflect this mod.
 
 Gladkey leads on inroll2, weak redirects and scissors. Its SFB is third-lowest either way, behind folia_ru and zanda_ru, and leads the pack among layouts with vowels on the left hand.
 
@@ -135,11 +137,17 @@ Bonus: Due to the way that `ь`, `й`, and `ю` behave in Russian, these alt fin
 
 I did not define an alt fingering for the uncommon bigram `юй`, but there are two options: pinky-index (see "Caps Lock → QWERTY B") or index-middle.
 
+### Left thumb → QWERTY `V`?
+
+If the `й` stretch bothers you and you type Space with your right thumb, one unconventional option is to use your left thumb for that key, which makes `йс` and all the `_й` bigrams easier. It's not an absolute game-changer in terms of the stats, but it may meaningfully improve typing comfort.
+
+However, if you do this, you will need to use the Caps Lock mod described in the next section and exclusively use Caps Lock for `ю`.
+
 ## Additional modifications
 
 These aren't reflected in the layout diagram. The Caps Lock mod requires additional setup. The `щё` mod is baked into the Ukelele file for Mac, but you will need to set something up at the OS level for Windows (e.g., via AutoHotkey) and Linux (e.g., via an event-interception rule).
 
-### Caps Lock → QWERTY B
+### Caps Lock → QWERTY `B`
 
 I recommend using [Karabiner-Elements](https://karabiner-elements.pqrs.org/) to map Caps Lock to the physical B key. This gives you two ways to type `ю`: the conventional way with the index finger for `ию ую`, and an alternative with the pinky for `аю ею ою яю`.
 
