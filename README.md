@@ -115,7 +115,7 @@ Another major goal was that no common consonant cluster should make you play Twi
 
 In particular, while the very common clusters `стр ств` are pretty typeable on most alt layouts, putting both `с` and `з` on the vowel hand additionally breaks up the worst clusters: `дст`, `встр`, `взгл`, `здр`.
 
-In fact, among consonant-consonant bigrams, the only common one that requires a row jump is `др`, which follows the shape of the hand. The other CC bigrams that involve a row jump are orders of magnitude less common.
+In fact, among consonant-consonant bigrams, the only common ones that require a row jump are `др` and `гр`, which follow the shape of the hand. The other CC bigrams that involve a row jump are orders of magnitude less common.
 
 ### Fingermap
 
