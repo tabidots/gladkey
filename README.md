@@ -237,5 +237,3 @@ Some good sites to practice on (that aren't dominated by political news) are:
 - https://nplus1.ru/
 - https://t-j.ru/
 - https://vc.ru/
-
-### Some 
