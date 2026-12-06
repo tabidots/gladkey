@@ -13,9 +13,9 @@ An alternative keyboard layout for typing Russian on a standard row-staggered ke
                   ␣
 ```
 
-<img width="492" height="176" alt="gladkey-heat" src="https://github.com/user-attachments/assets/aa5baf74-a9b1-4465-b2b9-2d5345a1da4f" />
+![Gladkey heatmap](img/gladkey-heatmap.png)
 
-**0.997% SFBs** with no alt fingerings, and **0.870%** with just a couple of them. Scissors and redirects are very low, and both `.` and `,` are present on the base layer.
+**0.996% SFBs** with no alt fingerings, and **0.831%** with just a couple of them. Scissors and redirects are very low, and both `.` and `,` are present on the base layer.
 
 ## Comparison
 
@@ -25,15 +25,15 @@ Layouts not intended for standard row-staggered keyboards are excluded from this
 
 | Layout | Has `.`? | Has `,`? | Vowel hand | SFB% ↓ | SFS% ↓ | Inroll2 ↑ | Red% ↓ | Weak Red% ↓ | Stretch ↓ | Scissor ↓ |
 |---|:---:|:---:|:---:|---:|---:|---:|---:|---:|---:|---:|
-| gladkey (with alts) | yes | yes | left | 0.87 | 8.74 | 26.28 | 3.31 | **0.01** | 6.29 | 3.09 |
-| gladkey (no alts) | yes | yes | left | 1.00 | 8.76 | **26.40** | 3.20 | **0.01** | 6.08 | **2.90** |
+| gladkey (with alts) | yes | yes | left | 0.83 | 8.77 | **26.32** | 3.34 | **0.01** | 6.09 | 2.95 |
+| gladkey (no alts)   | yes | yes | left | 1.00 | 8.74 | **26.32** | 3.22 | **0.01** | 6.10 | **2.90** |
 | [folia_ru](https://akl.gg/#.gQC6MDFNMkNaQVFHUzc3WURSUlhGNzNCS05FNEg) | no | no | right | **0.82** | 7.42 | 25.25 | 8.05 | 0.31 | 5.86 | 13.07 |
 | [zanda_ru](https://akl.gg/#.gQC6MDFNMkNaUjZNUktXWkU1WkhaOEI4QTdNNjM) | no | no | right | **0.82** | 7.47 | 23.19 | 7.36 | 0.34 | 5.79 | 9.23 |
 | [zushi](https://akl.gg/#.gQC6MDFNMkNaUjlSSkQ0QkJWOFY5MDJWMzkxOTQ) | no | no | left | 1.01 | 8.42 | 16.17 | **2.58** | 1.50 | 4.26 | 11.65 |
 | [jupiter](https://akl.gg/#.gQC6MDFNMkNaREQ4RVJHV01WQUZKTlYyOEVOSk0) | no | no | left | 1.16 | 6.86 | 23.86 | 6.81 | 0.16 | 7.26 | 8.57 |
 | [callisto_alt](https://akl.gg/#.gQC6MDFNMkNaNlgwQjRGQ04xNUQwOE04UkI0RFE) | no | no | left | 1.24 | **6.73** | 22.53 | 7.06 | 0.16 | 6.77 | 8.29 |
 | [kharlamak](https://akl.gg/#.gQC6MDFNMkNaREZQUkYyTlpQWjk3NjAwSjY2Slg) | no | no | left | 1.55 | 8.63 | 19.15 | 3.17 | 0.09 | **3.50** | 11.43 |
-| [JCUKEN](https://akl.gg/#.gQC6MDFNMkNaREFGVkM1M0gzOERZM1ROTThIUkY) | no | Shift + `.` | mixed | 19.76 | 18.70 | 13.42 | 6.72 | 0.20 | 10.88 | 25.69 |
+| [JCUKEN](https://akl.gg/#.gQC6MDFNMkNaREFGVkM1M0gzOERZM1ROTThIUkY) | yes | Shift + `.` | mixed | 19.76 | 18.70 | 13.42 | 6.72 | 0.20 | 10.88 | 25.69 |
 
 > [!NOTE]
 > Both Gladkey rows use the modified fingermap described under "Fingermap" below, so some alt fingering is baked in. Only the first row also applies the alt fingerings listed in "Alt fingerings" below. The stats for all layouts besides Gladkey reflect the standard fingermap (as published on AKL.gg).
@@ -65,12 +65,12 @@ Swapping `з` and `ф` lowered stretch but raised left-index finger speed, becau
 
 ## Layers, symbols & dead keys
 
-<img width="682" height="250" alt="gladkey-typefu" src="https://github.com/user-attachments/assets/2fd06a0d-98ca-4a09-9257-6caece7bdcb4" />
+![Type-Fu image of Gladkey layout, showing the base, Shift, and Option layers](img/gladkey-typefu.png)
 
 ### Number row
 
 ```
-Shifted:    ~ ! @ № ; % : * ₽ ( ) _ +
+Shifted:    ~ ! @ № « % » * ₽ ( ) _ +
 Base:       ` 1 2 3 4 5 6 7 8 9 0 " =
 ```
 
@@ -78,11 +78,18 @@ Base:       ` 1 2 3 4 5 6 7 8 9 0 " =
 
 - `D` key: Base → `еЕ`, Option → `ёЁ`
 - `R` key: Base → `ьЬ`, Option → `ъЪ`
-- `N` key: Base → `,`, Shift → `-` (*что-то*), Option → `—` (*я — врач*)
-- `U` key: Base → `.`, Shift → `?`, Option → `«`, Option+Shift → `»`
-- `-` key: Base → `"`, Shift → `_`, Option → `'`
+- `N` key: Base → `,`, Shift → `-` (*что-то*)
+- `U` key: Base → `.`, Shift → `?`
+- `;` key: Base → `вВ`, Option → `:`, Shift + Option → `;`
+- `-` key: Base → `"`, Shift → `_`, Option → `—` (*я — врач*)
 
 Gladkey is designed for typing Russian prose. Symbols used mainly in code aren't included; switch to your English layout for those, as many Russian-speaking programmers already do.
+
+This should cover general punctuation needs. The standard Russian layout only has `"`, and the job of converting those to the guillemets `«»` customary in Russian is best left to a word processor. However, if you need to input them manually, they are on Shift + `4`/`6`.
+
+I additionally moved colon and semicolon to the letter rows on the Option layer (but note that the Shift/non-Shift output is the opposite of QWERTY, since colons are more frequent than semicolons.)
+
+macOS can convert two consecutive hyphens to an em dash in fields that support Smart Dashes (many web inputs don't). I am not sure about other operating systems, but in any case, if you need to input it manually, it is on Option + `-` (note that the U.S. Extended layout on Mac puts em dash on *Shift* + Option + `-`).
 
 ### Stress mark dead key
 
@@ -119,41 +126,55 @@ In particular, while the very common clusters `стр ств` are pretty typeabl
 
 In fact, among consonant-consonant bigrams, the only common ones that require a row jump are `др` and `гр`, which follow the shape of the hand. The other CC bigrams that involve a row jump are orders of magnitude less common.
 
-### Fingermap
+## Fingermap
 
-Gladkey uses the NokWTS fingermap with one modification: on the bottom-left, the left middle finger takes `X` rather than the left ring finger (an angle-mod variant: pinky, middle, index, index, index).
+Gladkey assumes the following deviations from standard touch typing finger assignment:
 
-<img width="2340" height="1472" alt="gladkey-fingermap" src="https://github.com/user-attachments/assets/a974fab1-0b93-412b-af3e-f0c17a4881ad" />
+- Left middle finger on the `R` key, à la NokWTS/Meteorite
+- Left middle finger on the `X` key, à la angle mod
+- Left index finger on the `C` key, à la angle mod
+- Left pinky on Caps Lock as a duplicate `B` key
 
-Colors show fingers. Split-colored keys (`ь`, `с`, `ю`) have an alt fingering.
+![Gladkey fingermap with list of alt fingerings](img/gladkey-fingermap.png)
 
-What's going on with `ю`? (Pun intended.) For more on that, see "Alt fingerings" and "Caps Lock → QWERTY B" below.
+Colors show fingers. Split-colored keys (`ь`, `с`, `я`) have an alt fingering.
+
+### Caps Lock → QWERTY `B`
+
+For Mac users, I recommend using [Karabiner-Elements](https://karabiner-elements.pqrs.org/) to map Caps Lock to the physical B key. This gives you two ways to type `ю`: the conventional way with the index finger for `ию ую`, and an alternative with the pinky for `аю ею ою яю`.
+
+Why do this? After typing `а о я е` with the ring or middle finger, it's not possible to comfortably stretch to press `ю` with the index finger, while the pinky is practically already over the Caps Lock key.
+
+I originally started using this for typing in English (on my current layout, it types `v`), and it turns out that with this particular vowel layout, `ю` occurs at just the right frequency and in the right combinations to make this enhancement worthwhile.
+
+This can easily be done by going to "Simple Modifications" → "For all devices", then in the first drop-down menu, select "Modifier keys" → "Caps Lock" and in the second drop-down menu, select "Letter keys" → "b".
+
+For non-Mac users (these are Claude's suggestions; I have no way to test them):
+
+- **Windows**: `CapsLock::SC030` in AutoHotkey 
+- **Linux**: `capslock = b` under [main] in `/etc/keyd/default.conf`
 
 ### Alt fingerings
 
-The main alt fingerings are `йс` (index-middle) and `ья` (index-middle, with `ь` on the index finger as in standard touch typing). The alts involving `ю` (`аю`, `ею`, `ою`, `яю`) come from the Caps Lock remap described below. Together, all the alt fingerings account for about 0.15% of keypresses.
+Together, all the alt fingerings account for about 0.15% of keypresses. The main ones are `йс` (index-middle) and the ones involving `ь`. 
 
 Bonus: Due to the way that `ь`, `й`, and `ю` behave in Russian, these alt fingerings are all unidirectional.
 
-I did not define an alt fingering for the uncommon bigram `юй`, but there are two options: pinky-index (see "Caps Lock → QWERTY B") or index-middle.
+The reason for stipulating the left middle finger as the default finger for `ь` is that it makes the rule simpler:
+
+> [!IMPORTANT]  
+> Use the index finger for `ь` in `ье ья` (and `ъя ъе ъё`, with the Option key); otherwise, use the middle finger. 
+
+> [!TIP]
+> In sequences like `еться`, use whichever is more comfortable (the stats assume middle). The stats also assume middle-pinky for `ью` (`R-Caps Lock`), but index-middle (`RB`) is also reasonable.
+
+The ring finger on `я` might seem like a lot, but it is similar to the `rld` alt in [Eclipse](https://akl.gg/#.gQC6MDFNNzZYWENKWEMxUUpBWUhXNTQ2TlFGRTE). Like `rld`, the words/inflections that contain the relevant sequences (`йся зья жья`) are not numerous.
 
 ### Left thumb → QWERTY `V`?
 
 If the `й` stretch bothers you and you type Space with your right thumb, one unconventional option is to use your left thumb for that key, which makes `йс` and all the `_й` bigrams easier. It's not an absolute game-changer in terms of the stats, but it may meaningfully improve typing comfort.
 
-However, if you do this, you will need to use the Caps Lock mod described in the next section and exclusively use Caps Lock for `ю`.
-
-## Additional modifications
-
-These aren't reflected in the layout diagram. The Caps Lock mod requires additional setup. The `щё` mod is baked into the Ukelele file for Mac, but you will need to set something up at the OS level for Windows (e.g., via AutoHotkey) and Linux (e.g., via an event-interception rule).
-
-### Caps Lock → QWERTY `B`
-
-I recommend using [Karabiner-Elements](https://karabiner-elements.pqrs.org/) to map Caps Lock to the physical B key. This gives you two ways to type `ю`: the conventional way with the index finger for `ию ую`, and an alternative with the pinky for `аю ею ою яю`.
-
-Why do this? After typing `а о я е` with the ring or middle finger, it's not possible to comfortably stretch to press `ю` with the index finger, while the pinky is practically already over the Caps Lock key.
-
-I originally started using this for typing in English (on my current layout, it types `v`), and it turns out that with this particular vowel layout, `ю` occurs at just the right frequency and in the right combinations to make this enhancement worthwhile.
+However, if you do this, you will need to exclusively use Caps Lock for `ю`, which means alting `ую ию` with ring-pinky.
 
 ### Typing `щё`
 
@@ -161,16 +182,60 @@ I originally started using this for typing in English (on my current layout, it 
 
 Sure, you could just type `е`, but as a learner of Russian, this is a huge pet peeve of mine, especially in participles, where the stress may not be obvious (`-щённый` vs `-щенный`).
 
-Meanwhile, the bigram `що` is practically nonexistent in ordinary Russian text, so it is a good candidate for a dead-key substitution. It is also phonetically transparent: `щё` is pronounced identically to `що`, so typing `що` preserves the sequence's pronunciation while the dead-key operation outputs the correct spelling.
+Meanwhile, the identically pronounced bigram `що` is practically nonexistent in ordinary Russian text, so a function that automatically converts `що → щё` seems like a no-brainer convenience upgrade.
 
-The included macOS layout, made in [Ukelele](https://software.sil.org/ukelele/), includes the following two dead-key states:
+On Mac, this can be done with [Hammerspoon 2](https://www.hammerspoon.org) using the included `gladkey-yo.js`. It watches what you type and posts a real `ё` in place of the `о`, rather than relying on a dead key, so it also works on sites like Monkeytype that don't handle dead keys well.
 
-- Pressing `щ` triggers the state `що → щё`, with `щ` as its terminator. In this state, pressing `о` outputs `щё`.
-- Pressing `Щ` triggers the state `Що → Щё`, with `Щ` as its terminator. In this state, pressing `о` outputs `Щё`, and pressing `О` outputs `ЩЁ`.
+**Setup**
 
-Pressing any other key after `щ` or `Щ` outputs the letter normally, followed by that key. This makes `щё` considerably easier to type without using another key or layer.
+1. Install Hammerspoon 2. It's still in beta, and the script was tested on 1.0.0-beta7. It will not work on the original Hammerspoon, which uses Lua.
+2. Copy `gladkey-yo.js` into your Hammerspoon config folder. The default is `~/.config/Hammerspoon2/`; if you chose a different location during setup, run `console.log(hs.appinfo.configDir)` in the Hammerspoon console to find it.
+3. Add this line to `init.js` in that folder (create the file if it doesn't exist):
+
+   ```js
+   require("./gladkey-yo.js")
+   ```
+
+4. Grant the permissions Hammerspoon asks for: Accessibility (to watch keystrokes) and the separate event-posting permission (to send the `ё`). Without the second one, the replacement is silently dropped.
+5. Reload Hammerspoon.
+
+**What it does**
+
+- `що → щё`, `Що → Щё`, `ЩО → ЩЁ`.
+- It only runs while the active input source's ID contains `gladkey`. To check yours, switch to the layout and run `console.log(hs.keycodes.currentSourceID())`. If it doesn't contain `gladkey`, change `SOURCE_MATCH` at the top of the script.
+- To undo a replacement, press Backspace and type `о` again; it stays `о`.
+- In password fields and anywhere else macOS Secure Input is on, Hammerspoon can't see keystrokes, so you'll just get `що`.
+- `ё` is still on the Option layer if you need it after something other than `щ`.
 
 
 ## Platforms
 
-The setup above is macOS-specific (Karabiner-Elements, Ukelele, the Option layer). Equivalents for Linux (XKB) and Windows (e.g. MSKLC or AutoHotkey) would be welcome. Pull requests and issues are open.
+The setup above is macOS-specific (Karabiner-Elements, Ukelele, the Option layer, Hammerspoon). Equivalents for Linux (XKB) and Windows (e.g. MSKLC or AutoHotkey) would be welcome. Pull requests and issues are open.
+
+
+## How to practice
+
+Practicing typing in Russian is not quite like practicing in English. For one, most typing trainers just have you type either nonsense words at the beginning (which is motivationally difficult) or only ever give you words in their dictionary form (which is not representative of the language). If you only get fast at typing dictionary forms, you'll be woefully underprepared for real-world Russian.
+
+You need real sentences, but Monkeytype quotes are often too literary or long.
+
+I recommend [Type-Fu](https://type-fu.com/) for getting used to the layout. I have included the following files for use with Type-Fu:
+
+- A layout file, with the Option layer
+- The top 2k words from the AKL.gg Russian corpus (not normalized to dictionary forms!)
+- A quotes file, with all the Russian Monkeytype quotes, and all punctuation converted to finger-friendly variants: `«»` → `"`, `—` → `-`. Some quotes are very long and literary, though, and many are translations of English aphorisms
+
+I've also included a [Tampermonkey](https://www.tampermonkey.net) userscript that modifies [Monkeytype](https://monkeytype.com) so that when you set the keyboard to emulate the JCUKEN layout, the site remaps the keys *and the keymap* to Gladkey, so you don't need to install anything or spin up a local instance of Monkeytype.
+
+Finally, I recommend [this typing practice Chrome extension](https://chromewebstore.google.com/detail/typing-practice/jmelinmnnkfanophcakljpmanhhndcgj). One undocumented but very helpful feature is that it treats `«»` like `"` and all hyphen-like characters like `-`, so you don't actually have to agonize over proper punctuation.
+
+Some good sites to practice on (that aren't dominated by political news) are:
+
+- https://lifehacker.ru/
+- https://knife.media/
+- https://34travel.me/
+- https://nplus1.ru/
+- https://t-j.ru/
+- https://vc.ru/
+
+### Some 
