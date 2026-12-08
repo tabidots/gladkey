@@ -25,7 +25,7 @@
     "Digit4": {
       "default": {
         "base": "4",
-        "shift": ";"
+        "shift": "«"
       }
     },
     "Digit5": {
@@ -37,7 +37,7 @@
     "Digit6": {
       "default": {
         "base": "6",
-        "shift": ":"
+        "shift": "»"
       }
     },
     "Digit7": {
@@ -105,9 +105,7 @@
     "KeyU": {
       "default": {
         "base": ".",
-        "shift": "?",
-        "alt": "«",
-        "altShift": "»"
+        "shift": "?"
       }
     },
     "KeyI": {
@@ -130,8 +128,8 @@
     },
     "BracketLeft": {
       "default": {
-        "base": "х",
-        "shift": "Х"
+        "base": "ф",
+        "shift": "Ф"
       }
     },
     "BracketRight": {
@@ -199,7 +197,9 @@
     "Semicolon": {
       "default": {
         "base": "в",
-        "shift": "В"
+        "shift": "В",
+        "alt": ":",
+        "altShift": ";"
       }
     },
     "Quote": {
@@ -223,8 +223,8 @@
     },
     "KeyC": {
       "default": {
-        "base": "ф",
-        "shift": "Ф"
+        "base": "х",
+        "shift": "Х"
       }
     },
     "KeyV": {
@@ -242,8 +242,7 @@
     "KeyN": {
       "default": {
         "base": ",",
-        "shift": "-",
-        "alt": "—"
+        "shift": "-"
       }
     },
     "KeyM": {
@@ -274,7 +273,7 @@
       "default": {
         "base": "\"",
         "shift": "_",
-        "alt": "'"
+        "alt": "—"
       }
     },
     "Equal": {

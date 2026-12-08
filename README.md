@@ -7,15 +7,15 @@ An alternative keyboard layout for typing Russian on a standard row-staggered ke
 ## The layout
 
 ```
- у а я ь ж   щ . д м г х ц
+ у а я ь ж   щ . д м г ц ф
   и о е с з   л н т к в б
-   ы э ф й ю   , р ш ч п
+   ы э х й ю   , р ш ч п
                   ␣
 ```
 
 ![Gladkey heatmap](img/gladkey-heatmap.png)
 
-**0.996% SFBs** with no alt fingerings, and **0.831%** with just a couple of them. Scissors and redirects are very low, and both `.` and `,` are present on the base layer.
+**0.970% SFBs** with no alt fingerings, and **0.831%** with just a couple of them. Scissors and redirects are very low, and both `.` and `,` are present on the base layer.
 
 ## Comparison
 
@@ -25,10 +25,10 @@ Layouts not intended for standard row-staggered keyboards are excluded from this
 
 | Layout | Has `.`? | Has `,`? | Vowel hand | SFB% ↓ | SFS% ↓ | Inroll2 ↑ | Red% ↓ | Weak Red% ↓ | Stretch ↓ | Scissor ↓ |
 |---|:---:|:---:|:---:|---:|---:|---:|---:|---:|---:|---:|
-| gladkey (with alts) | yes | yes | left | 0.83 | 8.77 | **26.32** | 3.34 | **0.01** | 6.09 | 2.95 |
-| gladkey (no alts)   | yes | yes | left | 1.00 | 8.74 | **26.32** | 3.22 | **0.01** | 6.10 | **2.90** |
-| [folia_ru](https://akl.gg/#.gQC6MDFNMkNaQVFHUzc3WURSUlhGNzNCS05FNEg) | no | no | right | **0.82** | 7.42 | 25.25 | 8.05 | 0.31 | 5.86 | 13.07 |
-| [zanda_ru](https://akl.gg/#.gQC6MDFNMkNaUjZNUktXWkU1WkhaOEI4QTdNNjM) | no | no | right | **0.82** | 7.47 | 23.19 | 7.36 | 0.34 | 5.79 | 9.23 |
+| gladkey (with alts) | yes | yes | left | **0.81** | 8.71 | **26.98** | 3.50 | **0.01** | 6.05 | 2.98 |
+| gladkey (no alts)   | yes | yes | left | 0.97 | 8.68 | **26.98** | 3.38 | **0.01** | 6.05 | **2.91** |
+| [folia_ru](https://akl.gg/#.gQC6MDFNMkNaQVFHUzc3WURSUlhGNzNCS05FNEg) | no | no | right | 0.82 | 7.42 | 25.25 | 8.05 | 0.31 | 5.86 | 13.07 |
+| [zanda_ru](https://akl.gg/#.gQC6MDFNMkNaUjZNUktXWkU1WkhaOEI4QTdNNjM) | no | no | right | 0.82 | 7.47 | 23.19 | 7.36 | 0.34 | 5.79 | 9.23 |
 | [zushi](https://akl.gg/#.gQC6MDFNMkNaUjlSSkQ0QkJWOFY5MDJWMzkxOTQ) | no | no | left | 1.01 | 8.42 | 16.17 | **2.58** | 1.50 | 4.26 | 11.65 |
 | [jupiter](https://akl.gg/#.gQC6MDFNMkNaREQ4RVJHV01WQUZKTlYyOEVOSk0) | no | no | left | 1.16 | 6.86 | 23.86 | 6.81 | 0.16 | 7.26 | 8.57 |
 | [callisto_alt](https://akl.gg/#.gQC6MDFNMkNaNlgwQjRGQ04xNUQwOE04UkI0RFE) | no | no | left | 1.24 | **6.73** | 22.53 | 7.06 | 0.16 | 6.77 | 8.29 |
@@ -40,7 +40,7 @@ Layouts not intended for standard row-staggered keyboards are excluded from this
 >
 > A further modification involves using the thumb on the `V` key (described below), but the stats above do not reflect this mod.
 
-Gladkey leads on inroll2, weak redirects and scissors. Its SFB is third-lowest either way, behind folia_ru and zanda_ru, and leads the pack among layouts with vowels on the left hand.
+Gladkey leads on inroll2, weak redirects and scissors. Its SFB is the lowest of any published layout with alts, and third-lowest without, behind folia_ru and zanda_ru, and leads the pack among layouts with vowels on the left hand.
 
 On the other hand, its SFS is the highest of the modern layouts, and stretch is mid-pack. For me, that is an acceptable tradeoff for low scissors, low row jumps, and having punctuation on the base layer. 
 
@@ -122,7 +122,7 @@ Precedents for this "hand-shaped" design include Arno Klein's [Engram](https://g
 
 Another major goal was that no common consonant cluster should make you play Twister with your fingers, which especially seems to plague layouts with the vowels on the right hand.
 
-In particular, while the very common clusters `стр ств` are pretty typeable on most alt layouts, putting both `с` and `з` on the vowel hand additionally breaks up the worst clusters: `дст`, `встр`, `взгл`, `здр`.
+In particular, while the very common clusters `стр ств` are pretty typeable on most alt layouts, putting both `с` and `з` on the vowel hand additionally breaks up the worst clusters: `дст`, `встр`, `взгл`, `здр`, `взр`.
 
 In fact, among consonant-consonant bigrams, the only common ones that require a row jump are `др` and `гр`, which follow the shape of the hand. The other CC bigrams that involve a row jump are orders of magnitude less common.
 
