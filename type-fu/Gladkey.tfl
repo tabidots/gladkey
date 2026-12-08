@@ -128,14 +128,14 @@
     },
     "BracketLeft": {
       "default": {
-        "base": "ф",
-        "shift": "Ф"
+        "base": "ц",
+        "shift": "Ц"
       }
     },
     "BracketRight": {
       "default": {
-        "base": "ц",
-        "shift": "Ц"
+        "base": "ф",
+        "shift": "Ф"
       }
     },
     "KeyA": {
