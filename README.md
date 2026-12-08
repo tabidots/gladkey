@@ -56,9 +56,9 @@ If you strongly object to common letters on `G` and `H`, this layout isn't for y
 
 With `ь` on the left middle finger, that letter also contributes to the stretch metric. In practice, I think the left index finger may be more natural, but specifying alt fingerings for `е_ь` and `а_ь` could make the layout harder to learn. I'll only be able to know once I become reasonably fast at typing on it.
 
-Nine of the 11 most frequent letters are on the home row, and moving `з` or `л` off it brings back row jumps. On both Kharlamak and Zushi, the two layouts with the lowest stretch, `д` is on `O` and `л` is on `,`, so the common word `для` begins with a full scissor: ring finger on the top row, middle finger on the bottom row. On Gladkey the same bigram costs a stretch but no scissor.
+Nine of the 11 most frequent letters are on the home row, and moving `з` or `л` off it brings back row jumps. On both Kharlamak and Zushi, the two layouts with the lowest stretch, `д` is on `O` and `л` is on `,`, so the common word *для* begins with a full scissor: ring finger on the top row, middle finger on the bottom row. On Gladkey the same bigram costs a stretch but no scissor.
 
-In the top 15 stretch bigrams and top 15 stretch skipgrams, the only pair that combines an off-core right pinky key (`ц б ф`) with a non-index finger is `фк`, which is pretty much limited to `факт` and `эффект`. The bigrams `цк` (as in `немецкий`) and `фт` (as in `нефть`) are less common than I would have expected.
+In the top 15 stretch bigrams and top 15 stretch skipgrams, the only pair that combines an off-core right pinky key (`ц б ф`) with a non-index finger is `фк`, which is pretty much limited to *факт* and *эффект*. The bigrams `цк` (as in *немецкий*) and `фт` (as in *нефть*) are less common than I would have expected.
 
 
 ## Layers, symbols & dead keys
@@ -120,9 +120,13 @@ Precedents for this "hand-shaped" design include Arno Klein's [Engram](https://g
 
 Another major goal was that no common consonant cluster should make you play Twister with your fingers, which especially seems to plague layouts with the vowels on the right hand.
 
-In particular, while the very common clusters `стр ств` are pretty typeable on most alt layouts, putting both `с` and `з` on the vowel hand additionally breaks up the worst clusters: `дст`, `встр`, `взгл`, `здр`, `взр`.
+The very common clusters `стр` and `ств` (the top two three-consonant sequences in Russian) are quite typeable on most alt layouts. However, moving both `с` and `з` to the vowel hand additionally breaks up some of the worst ones: `дст` (#4), `здр `and `взр` (around #50), and the four-letter `встр` (#5) and `взгл` (#10).
 
 In fact, among consonant-consonant bigrams, the only common ones that require a row jump are `др` and `гр`, which follow the shape of the hand. The other CC bigrams that involve a row jump are orders of magnitude less common.
+
+Furthermore, the longest consonant cluster typed exclusively by the right hand is three letters. The most frequent is `нтр` (as in центр, about 1 in 700 words), which ranks only #12 among three-consonant clusters. Next come `ткр` (открыть) and `ндр` (Андрей), at roughly 1 in 1,200 words.
+
+As a tradeoff, the left hand has longer runs, as expected since it holds the vowels, but the common ones mostly revolve around `с` on the index finger. The only left-pinky repeats are `ии` and the rare `уу`, which only occurs in Latin-derived *-uum* words like *vacuum / вакуум*). `ии` is about as frequent (0.27%) as `oo`, a right-pinky repeat on Colemak, is in English (0.28%).
 
 ## Fingermap
 
