@@ -58,9 +58,7 @@ With `ь` on the left middle finger, that letter also contributes to the stretch
 
 Nine of the 11 most frequent letters are on the home row, and moving `з` or `л` off it brings back row jumps. On both Kharlamak and Zushi, the two layouts with the lowest stretch, `д` is on `O` and `л` is on `,`, so the common word `для` begins with a full scissor: ring finger on the top row, middle finger on the bottom row. On Gladkey the same bigram costs a stretch but no scissor.
 
-In the top 15 stretch bigrams and top 15 stretch skipgrams, the only pair that combines an off-core right pinky key (`х б ц`) with a non-index finger is `кц`, which comes almost entirely from words like `функция`.
-
-Swapping `з` and `ф` lowered stretch but raised left-index finger speed, because words like `жизнь` and `езжу` now involve a same-finger row jump. 
+In the top 15 stretch bigrams and top 15 stretch skipgrams, the only pair that combines an off-core right pinky key (`ц б ф`) with a non-index finger is `фк`, which is pretty much limited to `факт` and `эффект`. The bigrams `цк` (as in `немецкий`) and `фт` (as in `нефть`) are less common than I would have expected.
 
 
 ## Layers, symbols & dead keys
