@@ -4,6 +4,25 @@ An alternative keyboard layout for typing Russian on a standard row-staggered ke
 
 *Гладкий* means "smooth" (describing a surface). Well, it's not exactly like glide typing on a гладкий smartphone screen, but I'd like to think this layout makes typing Russian a little less effortful!
 
+- [The layout](#the-layout)
+- [Comparison](#comparison)
+  - [On stretches specifically](#on-stretches-specifically)
+- [Layers, symbols & dead keys](#layers-symbols--dead-keys)
+  - [Number row](#number-row)
+  - [Layers of the letter rows](#layers-of-the-letter-rows)
+  - [Stress mark dead key](#stress-mark-dead-key)
+- [Rationale](#rationale)
+- [Design notes](#design-notes)
+  - [Hand-shaped heatmap](#hand-shaped-heatmap)
+  - [Consonant clusters](#consonant-clusters)
+- [Fingermap](#fingermap)
+  - [Caps Lock → QWERTY `B`](#caps-lock--qwerty-b)
+  - [Alt fingerings](#alt-fingerings)
+  - [Left thumb → QWERTY `V`?](#left-thumb--qwerty-v)
+  - [Typing `щё`](#typing-щё)
+- [Platforms](#platforms)
+- [How to practice](#how-to-practice)
+
 ## The layout
 
 ```
