@@ -15,7 +15,7 @@ An alternative keyboard layout for typing Russian on a standard row-staggered ke
 
 ![Gladkey heatmap](img/gladkey-heatmap.png)
 
-**0.970% SFBs** with no alt fingerings, and **0.831%** with just a couple of them. Scissors and redirects are very low, and both `.` and `,` are present on the base layer.
+**0.970% SFBs** with no alt fingerings, and **0.794%** with just a couple of them. Scissors and redirects are very low, and both `.` and `,` are present on the base layer.
 
 ## Comparison
 
@@ -25,7 +25,7 @@ Layouts not intended for standard row-staggered keyboards are excluded from this
 
 | Layout | Has `.`? | Has `,`? | Vowel hand | SFB% ↓ | SFS% ↓ | Inroll2 ↑ | Red% ↓ | Weak Red% ↓ | Stretch ↓ | Scissor ↓ |
 |---|:---:|:---:|:---:|---:|---:|---:|---:|---:|---:|---:|
-| gladkey (with alts) | yes | yes | left | **0.81** | 8.71 | **26.98** | 3.50 | **0.01** | 6.05 | 2.98 |
+| gladkey (with alts) | yes | yes | left | **0.79** | 8.71 | **26.98** | 3.50 | **0.01** | 6.05 | 2.98 |
 | gladkey (no alts)   | yes | yes | left | 0.97 | 8.68 | **26.98** | 3.38 | **0.01** | 6.05 | **2.91** |
 | [folia_ru](https://akl.gg/#.gQC6MDFNMkNaQVFHUzc3WURSUlhGNzNCS05FNEg) | no | no | right | 0.82 | 7.42 | 25.25 | 8.05 | 0.31 | 5.86 | 13.07 |
 | [zanda_ru](https://akl.gg/#.gQC6MDFNMkNaUjZNUktXWkU1WkhaOEI4QTdNNjM) | no | no | right | 0.82 | 7.47 | 23.19 | 7.36 | 0.34 | 5.79 | 9.23 |
