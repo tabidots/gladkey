@@ -20,7 +20,7 @@ An alternative keyboard layout for typing Russian on a standard row-staggered ke
   - [Alt fingerings](#alt-fingerings)
   - [Left thumb → QWERTY `V`?](#left-thumb--qwerty-v)
   - [Typing `щё`](#typing-щё)
-- [Platforms](#platforms)
+- [Installation](#installation)
 - [How to practice](#how-to-practice)
 
 ## The layout
@@ -229,9 +229,12 @@ On Mac, this can be done with [Hammerspoon 2](https://www.hammerspoon.org) using
 - `ё` is still on the Option layer if you need it after something other than `щ`.
 
 
-## Platforms
+## Installation
 
 The setup above is macOS-specific (Karabiner-Elements, Ukelele, the Option layer, Hammerspoon). Equivalents for Linux (XKB) and Windows (e.g. MSKLC or AutoHotkey) would be welcome. Pull requests and issues are open.
+
+> [!NOTE]
+> The macOS installer `mac/Gladkey.dmg` installs a version of the layout with **QWERTY ⌘ shortcuts** (similar to the native *Dvorak + QWERTY ⌘* layout). Additionally, because the layout emits no characters in the `[A-Za-z]` range, its Control shortcuts work based on the hardware (QWERTY) keys, so Terminal hotkeys like `^C` to interrupt the running process work as expected.
 
 
 ## How to practice
