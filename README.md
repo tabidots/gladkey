@@ -2,9 +2,19 @@
 
 An alternative keyboard layout for typing Russian on a standard row-staggered keyboard.
 
+```
+ у а я ь ж   щ . д м г ц ф
+  и о е с з   л н т к в б
+   ы э х й ю   , р ш ч п
+                  ␣
+```
+
+![Gladkey heatmap](img/gladkey-heatmap.png)
+
+**0.970% SFBs** with no alt fingerings, and **0.794%** with just a couple of them. Scissors and redirects are very low, and both `.` and `,` are present on the base layer.
+
 *Гладкий* means "smooth" (describing a surface). Well, it's not exactly like glide typing on a гладкий smartphone screen, but I'd like to think this layout makes typing Russian a little less effortful!
 
-- [The layout](#the-layout)
 - [Comparison](#comparison)
   - [On stretches specifically](#on-stretches-specifically)
 - [Rationale](#rationale)
@@ -20,19 +30,6 @@ An alternative keyboard layout for typing Russian on a standard row-staggered ke
   - [Typing `щё`](#typing-щё)
 - [Installation](#installation)
 - [How to practice](#how-to-practice)
-
-## The layout
-
-```
- у а я ь ж   щ . д м г ц ф
-  и о е с з   л н т к в б
-   ы э х й ю   , р ш ч п
-                  ␣
-```
-
-![Gladkey heatmap](img/gladkey-heatmap.png)
-
-**0.970% SFBs** with no alt fingerings, and **0.794%** with just a couple of them. Scissors and redirects are very low, and both `.` and `,` are present on the base layer.
 
 ## Comparison
 
