@@ -7,14 +7,12 @@ An alternative keyboard layout for typing Russian on a standard row-staggered ke
 - [The layout](#the-layout)
 - [Comparison](#comparison)
   - [On stretches specifically](#on-stretches-specifically)
-- [Layers, symbols & dead keys](#layers-symbols--dead-keys)
-  - [Number row](#number-row)
-  - [Layers of the letter rows](#layers-of-the-letter-rows)
-  - [Stress mark dead key](#stress-mark-dead-key)
 - [Rationale](#rationale)
 - [Design notes](#design-notes)
   - [Hand-shaped heatmap](#hand-shaped-heatmap)
   - [Consonant clusters](#consonant-clusters)
+  - [Punctuation](#punctuation)
+  - [Layers and dead keys](#layers-and-dead-keys)
 - [Fingermap](#fingermap)
   - [Caps Lock → QWERTY `B`](#caps-lock--qwerty-b)
   - [Alt fingerings](#alt-fingerings)
@@ -55,9 +53,9 @@ Layouts not intended for standard row-staggered keyboards are excluded from this
 | [JCUKEN](https://akl.gg/#.gQC6MDFNMkNaREFGVkM1M0gzOERZM1ROTThIUkY) | yes | Shift + `.` | mixed | 19.76 | 18.70 | 13.42 | 6.72 | 0.20 | 10.88 | 25.69 |
 
 > [!NOTE]
-> Both Gladkey rows use the modified fingermap described under "Fingermap" below, so some alt fingering is baked in. Only the first row also applies the alt fingerings listed in "Alt fingerings" below. The stats for all layouts besides Gladkey reflect the standard fingermap (as published on AKL.gg).
+> Both Gladkey rows use the modified fingermap described under [Fingermap](#fingermap), so some alt fingering is baked in. Only the first row also applies the alt fingerings listed in [Alt fingerings](#alt-fingerings). The stats for all layouts besides Gladkey reflect the standard fingermap (as published on AKL.gg).
 >
-> A further modification involves using the thumb on the `V` key (described below), but the stats above do not reflect this mod.
+> A further modification involves using the thumb on the `V` key (described [below]((#left-thumb--qwerty-v))), but the stats above do not reflect this mod.
 
 Gladkey leads on inroll2, weak redirects and scissors. Its SFB is the lowest of any published layout with alts, and third-lowest without, behind folia_ru and zanda_ru, and leads the pack among layouts with vowels on the left hand.
 
@@ -80,37 +78,7 @@ Nine of the 11 most frequent letters are on the home row, and moving `з` or `л
 In the top 15 stretch bigrams and top 15 stretch skipgrams, the only pair that combines an off-core right pinky key (`ц б ф`) with a non-index finger is `фк`, which is pretty much limited to *факт* and *эффект*. The bigrams `цк` (as in *немецкий*) and `фт` (as in *нефть*) are less common than I would have expected.
 
 
-## Layers, symbols & dead keys
 
-![Type-Fu image of Gladkey layout, showing the base, Shift, and Option layers](img/gladkey-typefu.png)
-
-### Number row
-
-```
-Shifted:    ~ ! @ № « % » * ₽ ( ) _ +
-Base:       ` 1 2 3 4 5 6 7 8 9 0 " =
-```
-
-### Layers of the letter rows
-
-- `D` key: Base → `еЕ`, Option → `ёЁ`
-- `R` key: Base → `ьЬ`, Option → `ъЪ`
-- `N` key: Base → `,`, Shift → `-` (*что-то*)
-- `U` key: Base → `.`, Shift → `?`
-- `;` key: Base → `вВ`, Option → `:`, Shift + Option → `;`
-- `-` key: Base → `"`, Shift → `_`, Option → `—` (*я — врач*)
-
-Gladkey is designed for typing Russian prose. Symbols used mainly in code aren't included; switch to your English layout for those, as many Russian-speaking programmers already do.
-
-This should cover general punctuation needs. The standard Russian layout only has `"`, and the job of converting those to the guillemets `«»` customary in Russian is best left to a word processor. However, if you need to input them manually, they are on Shift + `4`/`6`.
-
-I additionally moved colon and semicolon to the letter rows on the Option layer (but note that the Shift/non-Shift output is the opposite of QWERTY, since colons are more frequent than semicolons.)
-
-macOS can convert two consecutive hyphens to an em dash in fields that support Smart Dashes (many web inputs don't). I am not sure about other operating systems, but in any case, if you need to input it manually, it is on Option + `-` (note that the U.S. Extended layout on Mac puts em dash on *Shift* + Option + `-`).
-
-### Stress mark dead key
-
-As a non-native speaker of Russian who has also developed a few online dictionary projects, I find it very helpful to have a way to input stress marks. So I have made **Option + `'`** a dead key that applies a stress mark (`´`) to the next vowel you type (or `´` alone if you type something else).
 
 ## Rationale
 
@@ -146,6 +114,36 @@ In fact, among consonant-consonant bigrams, the only common ones that require a 
 Furthermore, the longest consonant cluster typed exclusively by the right hand is three letters. The most frequent is `нтр` (as in центр, about 1 in 700 words), which ranks only #12 among three-consonant clusters. Next come `ткр` (открыть) and `ндр` (Андрей), at roughly 1 in 1,200 words.
 
 As a tradeoff, the left hand has longer runs, as expected since it holds the vowels, but the common ones mostly revolve around `с` on the index finger. The only left-pinky repeats are `ии` and the rare `уу`, which only occurs in Latin-derived *-uum* words like *vacuum / вакуум*). `ии` is about as frequent (0.27%) as `oo`, a right-pinky repeat on Colemak, is in English (0.28%).
+
+### Punctuation
+
+- `N` key: Base → `,`, Shift → `-` (*что-то*)
+- `U` key: Base → `.`, Shift → `?`
+- `;` key: Base → `вВ`, Option → `:`, Shift + Option → `;`
+- `-` key: Base → `"`, Shift → `_`, Option → `—` (*я — врач*)
+
+Gladkey is designed for typing Russian prose. Symbols used mainly in code aren't included; switch to your English layout for those, as many Russian-speaking programmers already do.
+
+This should cover general punctuation needs. The standard Russian layout only has `"`, and the job of converting those to the guillemets `«»` customary in Russian is best left to a word processor. However, if you need to input them manually, they are on Shift + `4`/`6`.
+
+I additionally moved colon and semicolon to the letter rows on the Option layer (but note that the Shift/non-Shift output is the opposite of QWERTY, since colons are more frequent than semicolons.)
+
+macOS can convert two consecutive hyphens to an em dash in fields that support Smart Dashes (many web inputs don't). I am not sure about other operating systems, but in any case, if you need to input it manually, it is on Option + `-` (note that the U.S. Extended layout on Mac puts em dash on *Shift* + Option + `-`).
+
+### Layers and dead keys
+
+![Type-Fu image of Gladkey layout, showing the base, Shift, and Option layers](img/gladkey-typefu.png)
+
+#### `ё` and `ъ`
+
+- `D` key: Base → `еЕ`, Option → `ёЁ`
+- `R` key: Base → `ьЬ`, Option → `ъЪ`
+
+For the combination `щё` specifically, see [Typing `щё`](#typing-щё).
+
+#### Stress mark dead key
+
+As a non-native speaker of Russian who has also developed a few online dictionary projects, I find it very helpful to have a way to input stress marks. So I have made **Option + `'`** a dead key that applies a stress mark (`´`) to the next vowel you type (or `´` alone if you type something else).
 
 ## Fingermap
 
